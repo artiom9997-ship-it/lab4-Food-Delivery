@@ -22,3 +22,17 @@ Food Delivery — вебзастосунок для керування кори�
 ## ER-діаграма бази даних
 
 ![ER-діаграма](screenshots/er-diagram.png)
+
+## Скріншоти застосунку
+
+### Головна сторінка
+![Головна сторінка](screenshots/home.png)
+
+### Користувачі
+![Користувачі](screenshots/users.png)
+
+### Кур'єри
+![Кур'єри](screenshots/couriers.png)
+
+### Замовлення
+![Замовлення](screenshots/orders.png)
